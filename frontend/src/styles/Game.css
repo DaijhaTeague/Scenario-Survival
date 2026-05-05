@@ -1,5 +1,6 @@
 .game-page {
   min-height: 100vh;
+  position: relative;
 
   background-size: cover;
   background-position: center;
@@ -10,3 +11,14 @@
 
   color: white;
 }
+
+.game-header {
+  position: absolute;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 560px;
+  text-align: center;
+}
+

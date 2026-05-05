@@ -125,11 +125,13 @@ function Game() {
       }}
     >
       <div className="game-card">
-        <h1>Scenario Survival</h1>
+        <div className="game-header">
+          <h1>Scenario Survival</h1>
 
-        <h2>
-          Scenario {currentIndex + 1} of {scenarios.length}
-        </h2>
+          <h2>
+            Scenario {currentIndex + 1} of {scenarios.length}
+          </h2>
+        </div>
 
         <ScoreDisplay score={score} />
         <Timer timeLeft={timeLeft} />

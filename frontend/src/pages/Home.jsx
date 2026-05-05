@@ -1,9 +1,11 @@
 import { Link } from "react-router-dom";
+import characterImage from "../assets/character.jpg";
+import homeBackground from "../assets/homescreen.webp";
 import "../styles/Home.css";
 
 function Home() {
   return (
-    <div className="home-page">
+    <div className="home-page" style={{ backgroundImage: `url(${homeBackground})` }}>
       <div className="home-content">
         <h1>Scenario Survival</h1>
         <p>Make quick decisions and survive each scenario.</p>
@@ -13,7 +15,7 @@ function Home() {
             <button>Start Game</button>
           </Link>
 
-          <div className="character">🧍🏽‍♀️</div>
+          <img src={characterImage} alt="Character" className="character" />
 
           <Link to="/leaderboard">
             <button>View Leaderboard</button>
